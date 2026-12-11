@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4e8fa">
+<title>트윈 캐러밴 | 시연영상</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; color: #372548; background: radial-gradient(ellipse at top left, #fff2df, transparent 48%), linear-gradient(138deg, #f8efff, #eadcf8); font-family: system-ui, sans-serif; }
+main { width: min(960px, 100%); margin: auto; padding: clamp(20px, 5vw, 56px); }
+header { margin-bottom: 24px; }
+p { margin: 8px 0; line-height: 1.6; }
+h1 { margin: 12px 0; font-size: clamp(28px, 6vw, 48px); letter-spacing: -.045em; }
+a { color: #542a7b; }
+.badge { display: inline-block; padding: 6px 13px; border: 1px solid #e0c7ef; border-radius: 999px; background: #f0dffb; font-weight: 700; }
+figure { margin: 0; }
+video { display: block; width: 100%; aspect-ratio: 8 / 5; border-radius: 20px; box-shadow: 0 14px 38px #4f326633; background: #f6e9ff; }
+figcaption { margin: 16px 0; line-height: 1.6; }
+nav { display: flex; flex-wrap: wrap; gap: 12px; }
+nav a { padding: 9px 14px; border: 1px solid #dfc7ee; border-radius: 999px; background: #fff8ff; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <span class="badge">✦ 트윈 캐러밴</span>
+    <h1>취향을 건네는 떠돌이 상인</h1>
+  </header>
+  <figure>
+    <video controls playsinline preload="metadata" poster="poster.jpg" aria-label="트윈 캐러밴 모바일 웹앱 시연영상">
+      <source src="demo.mp4" type="video/mp4">
+      <a href="demo.mp4">시연영상 MP4 열기</a>
+    </video>
+    <figcaption>가방 열기, 판매자 등록, 실제 Gemini 맞춤 멘트, 교환·구매와 판매자 옷장 수령까지 화면 설명과 함께 보여줘요.</figcaption>
+  </figure>
+  <nav aria-label="관련 링크">
+    <a href="https://github.com/orgs/twin-caravan">조직 Overview</a>
+    <a href="https://github.com/twin-caravan/backend#새-클론에서-시작하기">로컬에서 실행하기</a>
+    <a href="demo.mp4" download>MP4 다운로드</a>
+  </nav>
+</main>
+</body>
+</html>
