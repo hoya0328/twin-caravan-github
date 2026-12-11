@@ -6,7 +6,12 @@
 
 루미와 로아의 가방에서 누군가의 코디와 이야기가 담긴 물건을 만나요.
 
-[로컬에서 실행하기](https://github.com/twin-caravan/backend#새-클론에서-시작하기) · [프론트엔드](https://github.com/twin-caravan/frontend) · [백엔드](https://github.com/twin-caravan/backend) · [AI](https://github.com/twin-caravan/ai)
+<p>
+<a href="https://github.com/twin-caravan/backend#새-클론에서-시작하기"><img src="https://raw.githubusercontent.com/twin-caravan/.github/main/profile/images/chip-quickstart.png" alt="로컬에서 실행하기" width="154" height="38"></a> &nbsp;
+<a href="https://github.com/twin-caravan/frontend"><img src="https://raw.githubusercontent.com/twin-caravan/.github/main/profile/images/chip-frontend.png" alt="프론트엔드" width="105" height="38"></a> &nbsp;
+<a href="https://github.com/twin-caravan/backend"><img src="https://raw.githubusercontent.com/twin-caravan/.github/main/profile/images/chip-backend.png" alt="백엔드" width="90" height="38"></a> &nbsp;
+<a href="https://github.com/twin-caravan/ai"><img src="https://raw.githubusercontent.com/twin-caravan/.github/main/profile/images/chip-ai.png" alt="AI" width="61" height="38"></a>
+</p>
 
 <img src="https://raw.githubusercontent.com/twin-caravan/.github/main/profile/images/merchant.jpg" alt="트윈 캐러밴의 상인 방문 화면과 시연 설명" width="840">
 
