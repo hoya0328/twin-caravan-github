@@ -1,11 +1,11 @@
 <div align="center">
 
-# ✦ 트윈 캐러밴
+# 트윈 캐러밴
 
 **취향을 건네는 떠돌이 상인**
 
 <p>
-<a href="https://twin-caravan.github.io/.github/"><img src="https://raw.githubusercontent.com/twin-caravan/.github/main/profile/images/chip-video.png" alt="시연영상 보기" width="139"></a> &nbsp; <a href="https://github.com/twin-caravan/backend#새-클론에서-시작하기"><img src="https://raw.githubusercontent.com/twin-caravan/.github/main/profile/images/chip-quickstart.png" alt="로컬에서 실행하기" width="154"></a>
+<a href="https://twin-caravan.github.io/.github/"><img src="https://raw.githubusercontent.com/twin-caravan/.github/main/profile/images/chip-watch-demo.png" alt="시연영상 보기" width="146"></a> &nbsp; <a href="https://github.com/twin-caravan/backend#새-클론에서-시작하기"><img src="https://raw.githubusercontent.com/twin-caravan/.github/main/profile/images/chip-run-locally.png" alt="로컬에서 실행하기" width="170"></a>
 </p>
 
 <a href="https://twin-caravan.github.io/.github/"><img src="https://raw.githubusercontent.com/twin-caravan/.github/main/profile/images/merchant.jpg" width="850" alt="상인 루미와 로아가 있는 모바일 웹앱 시연영상"></a>
