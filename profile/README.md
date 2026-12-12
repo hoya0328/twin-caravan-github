@@ -44,8 +44,8 @@
 
 ## 프로젝트 구성
 
-| 저장소 | 담당 |
-| --- | --- |
-| <a href="https://github.com/twin-caravan/frontend"><img src="https://raw.githubusercontent.com/twin-caravan/.github/main/profile/images/chip-frontend.png" alt="프론트엔드" width="105"></a> | **React · TypeScript** — 모바일 웹앱, 판매자 등록, 카드와 거래 화면 |
-| <a href="https://github.com/twin-caravan/backend"><img src="https://raw.githubusercontent.com/twin-caravan/.github/main/profile/images/chip-backend.png" alt="백엔드" width="90"></a> | **FastAPI · SQLite** — 재고 예약, 공개 동의, 교환과 구매 |
-| <a href="https://github.com/twin-caravan/ai"><img src="https://raw.githubusercontent.com/twin-caravan/.github/main/profile/images/chip-ai.png" alt="AI" width="61"></a> | **Gemini · Ollama** — 코디 분석, 상품 소개, 맞춤 멘트 |
+<p>
+<a href="https://github.com/twin-caravan/frontend"><img src="https://raw.githubusercontent.com/twin-caravan/.github/main/profile/images/repo-frontend.png" alt="프론트엔드 · React 및 TypeScript · 모바일 웹앱, 등록과 거래" width="220" height="123"></a> &nbsp;
+<a href="https://github.com/twin-caravan/backend"><img src="https://raw.githubusercontent.com/twin-caravan/.github/main/profile/images/repo-backend.png" alt="백엔드 · FastAPI 및 SQLite · 재고 예약, 공개 동의, 정산" width="220" height="123"></a> &nbsp;
+<a href="https://github.com/twin-caravan/ai"><img src="https://raw.githubusercontent.com/twin-caravan/.github/main/profile/images/repo-ai.png" alt="AI · Gemini 및 Ollama · 코디 분석과 상인 멘트" width="220" height="123"></a>
+</p>
