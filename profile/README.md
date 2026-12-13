@@ -8,6 +8,8 @@
 <a href="https://twin-caravan.vercel.app"><img src="https://raw.githubusercontent.com/twin-caravan/.github/main/profile/images/chip-try-demo.png" alt="바로 체험하기" width="149"></a> &nbsp; <a href="https://twin-caravan.github.io/.github/"><img src="https://raw.githubusercontent.com/twin-caravan/.github/main/profile/images/chip-watch-demo.png" alt="시연영상 보기" width="146"></a> &nbsp; <a href="https://github.com/twin-caravan/backend#새-클론에서-시작하기"><img src="https://raw.githubusercontent.com/twin-caravan/.github/main/profile/images/chip-run-locally.png" alt="로컬에서 실행하기" width="170"></a>
 </p>
 
+<a href="https://drive.google.com/file/d/1QsnRc8MSklGSUu4KV1aOtjdeOpbLtaiv/view?usp=sharing"><b>서비스 소개서 보기 (PDF)</b></a>
+
 <a href="https://twin-caravan.github.io/.github/"><img src="https://raw.githubusercontent.com/twin-caravan/.github/main/profile/images/merchant-play.jpg" width="850" alt="상인 루미와 로아가 있는 모바일 웹앱 시연영상. 누르면 재생돼요."></a>
 
 여행자가 맡긴 물건은 그 사람의 코디와 이야기를 품고 상인의 가방을 거쳐 다음 여행자에게 건너가요.<br>
@@ -36,6 +38,8 @@
 ## 바로 써 보기
 
 설치 없이 [웹 데모](https://twin-caravan.vercel.app)에서 써 볼 수 있어요. 화면 위쪽 **데모 계정**에서 판매자와 구매자를 바꿔 가며 등록부터 교환까지 해 보세요. 모든 방문자가 같은 데모 데이터를 함께 써요.
+
+서비스 기획부터 구조, 트러블슈팅까지 16장으로 정리한 [서비스 소개서](https://drive.google.com/file/d/1QsnRc8MSklGSUu4KV1aOtjdeOpbLtaiv/view?usp=sharing)도 있어요.
 
 ## 로컬에서 실행하기
 
